@@ -1,0 +1,1 @@
+GitHub Pages：將 crystal-pwa 內所有檔案上傳至 repository 根目錄，Settings → Pages → main / (root)。既有版本更新 index.html、sw.js。V1.3 進階利潤分析預設收合。
